@@ -1,0 +1,67 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code / Cursor (local editor config — not for the repo)
+.vscode/*
+!.vscode/launch.json.example
+.cursor/
+.cursorrules
+*.code-workspace
+
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+secrets.json
+**/Secrets.xcconfig
+!**/Secrets.xcconfig.example
+
+# Firebase (add locally if you use push)
+**/google-services.json
+**/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android local config (SDK path + API keys)
+android/local.properties
+
+# Signing
+**/key.properties
+**/*.keystore
+**/*.jks

@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CleanAir KG (with secrets)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=WAQI_TOKEN=your_waqi_token_here"
+      ]
+    }
+  ]
+}

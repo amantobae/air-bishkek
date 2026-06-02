@@ -1,0 +1,73 @@
+import 'package:bishkek_air/models/sensor_station.dart';
+import 'package:google_maps_flutter/google_maps_flutter.dart';
+
+/// Координаты датчиков Бишкека из открытых источников (приблизительные).
+List<SensorStation> bishkekSensorStations() => [
+      SensorStation(
+        id: 'us-embassy',
+        name: 'Посольство США',
+        position: const LatLng(42.8266, 74.5698),
+        aqi: 92,
+        pm25: 31.0,
+        pm10: 48.0,
+        no2: 22.0,
+        so2: 8.0,
+        source: SensorSource.usEmbassy,
+      ),
+      SensorStation(
+        id: 'movegreen-center',
+        name: 'MoveGreen — центр',
+        position: const LatLng(42.8746, 74.6012),
+        aqi: 78,
+        pm25: 24.0,
+        pm10: 38.0,
+        no2: 15.0,
+        source: SensorSource.moveGreen,
+      ),
+      SensorStation(
+        id: 'movegreen-ala-archa',
+        name: 'MoveGreen — Ала-Арча',
+        position: const LatLng(42.8520, 74.5450),
+        aqi: 65,
+        pm25: 18.0,
+        pm10: 32.0,
+        source: SensorSource.moveGreen,
+      ),
+      SensorStation(
+        id: 'airkaz-dordoi',
+        name: 'AirKaz — Дордой',
+        position: const LatLng(42.8980, 74.6280),
+        aqi: 110,
+        pm25: 42.0,
+        pm10: 55.0,
+        no2: 28.0,
+        source: SensorSource.airKaz,
+      ),
+      SensorStation(
+        id: 'airkaz-novopavlovka',
+        name: 'AirKaz — Новопавловка',
+        position: const LatLng(42.9100, 74.5200),
+        aqi: 95,
+        pm25: 33.0,
+        pm10: 50.0,
+        source: SensorSource.airKaz,
+      ),
+      SensorStation(
+        id: 'movegreen-asanbai',
+        name: 'MoveGreen — Асанбай',
+        position: const LatLng(42.8350, 74.6350),
+        aqi: 88,
+        pm25: 29.0,
+        pm10: 44.0,
+        source: SensorSource.moveGreen,
+      ),
+      SensorStation(
+        id: 'movegreen-vefa',
+        name: 'MoveGreen — Вефа',
+        position: const LatLng(42.8650, 74.5800),
+        aqi: 72,
+        pm25: 22.0,
+        pm10: 36.0,
+        source: SensorSource.moveGreen,
+      ),
+    ];
